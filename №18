@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    // Задаємо 9 символів позиції, як у прикладі з методички
+    char p[9] = {'O', ' ', ' ', ' ', 'X', 'O', 'X', 'O', ' '};
+
+    cout << "Pozitsiya u gri Hrestiki-nulyki:" << endl;
+    
+    // Виводимо позицію у вигляді квадрата 3х3
+    cout << p[0] << p[1] << p[2] << endl;
+    cout << p[3] << p[4] << p[5] << endl;
+    cout << p[6] << p[7] << p[8] << endl;
+
+    return 0;
+}
